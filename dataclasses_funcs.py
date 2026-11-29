@@ -119,5 +119,5 @@ DATACLASSES_HELP = [
 ]
 
 IMPORT_NAME = "dataclasses"
-IMPORT_CHECK = "(dataclasses\.|enum\.|abc\.)"
+IMPORT_CHECK = r"(dataclasses\.|enum\.|abc\.)"
 IMPORT_STATEMENT = "from dataclasses import dataclass, field, asdict, astuple, replace; from enum import Enum, IntEnum, IntFlag, Flag, auto, unique; from abc import ABC, abstractmethod"
