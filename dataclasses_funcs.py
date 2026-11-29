@@ -28,7 +28,6 @@ DATACLASSES_FUNCS = {
     
     # دوال مساعدة
     "MISSING": "dataclasses.MISSING",
-    "اختر_النوع": "dataclasses.KW_ONLY",
     
     # Enum
     "Enum": "enum.Enum",
