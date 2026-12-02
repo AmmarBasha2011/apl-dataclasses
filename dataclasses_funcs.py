@@ -31,24 +31,26 @@ DATACLASSES_FUNCS = {
     
     # Enum
     "Enum": "enum.Enum",
+    "تعداد": "enum.Enum",
     "Flag": "enum.Flag",
     "IntFlag": "enum.IntFlag",
     "IntEnum": "enum.IntEnum",
     "StrEnum": "enum.StrEnum",
     
     # خصائص Enum
-    "قيم": "EnumType",
+    "قيم": "enum.EnumType",
     "EnumMeta": "enum.EnumMeta",
     
     # دوال Enum
     "auto": "enum.auto",
     "فريد": "enum.unique",
-    "عضو_تعداد": "EnumMember",
+    "عضو_تعداد": "enum.member",
     
     # ABC
     "ABC": "abc.ABC",
     "ABCMeta": "abc.ABCMeta",
     "دالة_مجردة": "abc.abstractmethod",
+    "abstract_method": "abc.abstractmethod",
     "خاصية_مجردة": "abc.abstractproperty",
     "static_method": "staticmethod",
     "class_method": "classmethod",
@@ -77,7 +79,7 @@ DATACLASSES_FUNCS = {
     "استبدال": "dataclasses.replace",
     "تحويل_لصف": "dataclasses.astuple",
     "تحويل_لقاموس": "dataclasses.asdict",
-    "تلقائي_بيانات": "dataclasses.field",
+    "تلقائي_بيانات": "enum.auto",
     "حقول_بيانات": "dataclasses.fields",
     "فحص_فئة_بيانات": "dataclasses.is_dataclass",
     "مجرد": "abc.ABC",
