@@ -74,6 +74,13 @@ DATACLASSES_FUNCS = {
     "اختر_اسم": "__name__",
     "اختر_وحدة": "__module__",
     "اختر_ملف": "__file__",
+    "استبدال": "dataclasses.replace",
+    "تحويل_لصف": "dataclasses.astuple",
+    "تحويل_لقاموس": "dataclasses.asdict",
+    "تلقائي_بيانات": "dataclasses.field",
+    "حقول_بيانات": "dataclasses.fields",
+    "فحص_فئة_بيانات": "dataclasses.is_dataclass",
+    "مجرد": "abc.ABC",
 }
 
 DATACLASSES_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(DATACLASSES_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("

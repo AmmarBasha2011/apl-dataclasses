@@ -73,6 +73,13 @@
 | `اختر_اسم` | `__name__` | دالة |
 | `اختر_وحدة` | `__module__` | دالة |
 | `اختر_ملف` | `__file__` | دالة |
+| `استبدال` | `dataclasses.replace` | دالة |
+| `تحويل_لصف` | `dataclasses.astuple` | دالة |
+| `تحويل_لقاموس` | `dataclasses.asdict` | دالة |
+| `تلقائي_بيانات` | `dataclasses.field` | دالة |
+| `حقول_بيانات` | `dataclasses.fields` | دالة |
+| `فحص_فئة_بيانات` | `dataclasses.is_dataclass` | دالة |
+| `مجرد` | `abc.ABC` | دالة |
 
 ## الملفات
 
